@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "WebFetch(domain:www.iotics.io)",
+      "WebFetch(domain:pagespeed.web.dev)",
+      "Bash(curl:*)",
+      "Bash(python3:*)",
+      "WebFetch(domain:www.haboodle.co.uk)",
+      "WebFetch(domain:www.googleapis.com)",
+      "WebFetch(domain:www.chandlers-estates.co.uk)",
+      "WebSearch",
+      "WebFetch(domain:www.duncanyeardley.co.uk)",
+      "WebFetch(domain:www.maskells.com)",
+      "Bash(mkdir \"C:\\\\Users\\\\Admin\\\\Documents\\\\Coding\\\\1.SEO Audit\\\\ideaaspaace\" && cd \"C:\\\\Users\\\\Admin\\\\Documents\\\\Coding\\\\1.SEO Audit\" && python -c \"\nimport subprocess\nresult = subprocess.run\\(['python', 'scripts/fetch_page.py', 'https://www.ideaaspaace.com/'], capture_output=True, encoding='utf-8', errors='replace'\\)\nwith open\\('ideaaspaace/homepage.html', 'w', encoding='utf-8'\\) as f:\n    f.write\\(result.stdout\\)\nprint\\('Saved. Length:', len\\(result.stdout\\)\\)\nif result.stderr:\n    print\\('STDERR:', result.stderr[:300]\\)\n\" 2>&1)",
+      "WebFetch(domain:www.ideaaspaace.com)",
+      "Bash(mv:*)",
+      "WebFetch(domain:www.colourworx.in)",
+      "WebFetch(domain:www.jackson-stops.co.uk)"
+    ]
+  }
+}
